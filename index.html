@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#08111f">
+  <meta name="description" content="Play Clutch & Shift manual driving simulator on mobile and desktop.">
+  <title>Clutch & Shift — Mobile Driving Simulator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="shell">
+    <header class="topbar">
+      <a class="brand" href="./" aria-label="Clutch and Shift home">
+        <span class="brand-mark">C</span>
+        <span>CLUTCH <b>&</b> SHIFT</span>
+      </a>
+      <span class="status"><i></i> READY TO DRIVE</span>
+    </header>
+
+    <section class="hero">
+      <p class="eyebrow">MANUAL DRIVING SIMULATOR</p>
+      <h1>Take the wheel.<br><span>Master the shift.</span></h1>
+      <p class="intro">Drive a manual car, work the clutch and explore the road. Built to launch easily on phones, tablets and computers.</p>
+      <div class="actions">
+        <button class="play-button" id="playButton" type="button">
+          <span class="play-icon" aria-hidden="true">▶</span>
+          <span>PLAY NOW</span>
+        </button>
+        <button class="secondary-button" id="fullscreenButton" type="button">⛶ Fullscreen</button>
+      </div>
+      <p class="hint" id="hint">Tap PLAY NOW to load the simulator.</p>
+    </section>
+
+    <section class="game-card" aria-label="Driving simulator">
+      <div class="game-heading">
+        <div><span class="live-dot"></span> SIMULATOR</div>
+        <a href="https://random.express/manual-driving-simulator/" target="_blank" rel="noopener noreferrer">Open original ↗</a>
+      </div>
+      <div class="game-frame" id="gameFrame">
+        <div class="placeholder" id="placeholder">
+          <div class="steering">◉</div>
+          <h2>Your drive starts here</h2>
+          <p>Press PLAY NOW to load Clutch & Shift.</p>
+          <button class="small-play" id="placeholderPlay" type="button">▶ Start driving</button>
+        </div>
+        <iframe
+          id="game"
+          title="Clutch & Shift manual driving simulator"
+          src="about:blank"
+          data-src="https://random.express/manual-driving-simulator/"
+          allow="fullscreen; autoplay; gamepad; accelerometer; gyroscope; clipboard-read; clipboard-write"
+          allowfullscreen
+          loading="lazy"
+          referrerpolicy="strict-origin-when-cross-origin">
+        </iframe>
+      </div>
+    </section>
+
+    <section class="tips">
+      <article><span>01</span><div><h3>Turn your phone sideways</h3><p>Landscape gives the driving controls more room.</p></div></article>
+      <article><span>02</span><div><h3>Use touch controls</h3><p>Steer, accelerate, clutch and brake using the on-screen controls in the game.</p></div></article>
+      <article><span>03</span><div><h3>Need the full game page?</h3><p>If the game does not load inside this frame, open the original game directly.</p><a href="https://random.express/manual-driving-simulator/" target="_blank" rel="noopener noreferrer">Open Clutch & Shift ↗</a></div></article>
+    </section>
+
+    <footer>Fan-made mobile launcher. The simulator is provided by Random.Express.</footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>

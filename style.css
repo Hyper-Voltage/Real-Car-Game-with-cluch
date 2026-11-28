@@ -1,0 +1,56 @@
+* { box-sizing: border-box; }
+:root { color-scheme: dark; --bg:#08111f; --panel:#101d30; --muted:#a8b6ca; --text:#f5f8ff; --lime:#b9f36b; --cyan:#68d8ff; }
+html { min-height:100%; background:var(--bg); }
+body { margin:0; color:var(--text); font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif; background:radial-gradient(ellipse at 80% 0%,#193456 0,transparent 38%),linear-gradient(145deg,#08111f,#0b1728 60%,#101b2d); }
+button,a { font:inherit; }
+.shell { width:min(1120px,100% - 36px); margin:auto; padding:22px 0 28px; }
+.topbar { display:flex; justify-content:space-between; align-items:center; gap:12px; }
+.brand { display:flex; align-items:center; gap:10px; color:var(--text); text-decoration:none; font-weight:900; letter-spacing:.09em; font-size:14px; }
+.brand b { color:var(--lime); }
+.brand-mark { display:grid; place-items:center; width:34px; height:34px; border-radius:10px; color:#101b20; background:var(--lime); font-size:20px; font-weight:1000; }
+.status { color:#c5d4e6; font-size:10px; letter-spacing:.14em; font-weight:800; }
+.status i,.live-dot { display:inline-block; width:7px; height:7px; margin-right:7px; border-radius:50%; background:var(--lime); box-shadow:0 0 12px #b9f36b; }
+.hero { padding:54px 0 28px; max-width:720px; }
+.eyebrow { color:var(--lime); font-size:11px; font-weight:900; letter-spacing:.2em; }
+h1 { margin:12px 0; font-size:clamp(42px,7vw,76px); line-height:.98; letter-spacing:-.055em; }
+h1 span { color:var(--lime); }
+.intro { max-width:580px; color:var(--muted); line-height:1.65; font-size:16px; }
+.actions { display:flex; flex-wrap:wrap; gap:12px; margin-top:25px; }
+.play-button,.secondary-button,.small-play { min-height:54px; border:0; border-radius:14px; padding:0 24px; cursor:pointer; font-weight:950; letter-spacing:.06em; }
+.play-button { display:flex; align-items:center; gap:12px; color:#101b20; background:var(--lime); box-shadow:0 8px 30px #b9f36b30; }
+.play-button:active,.small-play:active { transform:scale(.98); }
+.play-icon { font-size:17px; }
+.secondary-button { color:var(--text); border:1px solid #40516a; background:#14243a; letter-spacing:0; }
+.hint { min-height:20px; color:#9aabc1; font-size:12px; }
+.game-card { overflow:hidden; border:1px solid #2b3d56; border-radius:20px; background:#0b1422; box-shadow:0 20px 65px #0006; }
+.game-heading { height:48px; padding:0 16px; display:flex; align-items:center; justify-content:space-between; color:#d7e2f0; font-size:11px; font-weight:900; letter-spacing:.12em; }
+.game-heading a,.tips a { color:var(--lime); text-decoration:none; letter-spacing:0; }
+.game-frame { position:relative; width:100%; height:min(68vh,680px); min-height:360px; background:#050a12; }
+iframe { display:none; width:100%; height:100%; border:0; background:#050a12; }
+.game-frame.loaded iframe { display:block; }
+.placeholder { position:absolute; inset:0; display:flex; flex-direction:column; align-items:center; justify-content:center; text-align:center; padding:20px; background:radial-gradient(circle at 50% 40%,#1d3857,#07101d 70%); }
+.game-frame.loaded .placeholder { display:none; }
+.steering { display:grid; place-items:center; width:82px; height:82px; border:8px solid #9fb1c8; border-radius:50%; color:var(--lime); font-size:38px; margin-bottom:12px; }
+.placeholder h2 { margin:6px 0; font-size:24px; }
+.placeholder p { color:var(--muted); }
+.small-play { min-height:44px; color:#101b20; background:var(--lime); margin-top:10px; }
+.tips { display:grid; grid-template-columns:repeat(3,1fr); gap:14px; padding:20px 0; }
+.tips article { display:flex; gap:12px; padding:18px; border:1px solid #263a54; border-radius:15px; background:#101d30b8; }
+.tips article>span { color:var(--lime); font-weight:900; font-size:12px; }
+.tips h3 { margin:0 0 7px; font-size:14px; }
+.tips p { margin:0 0 8px; color:var(--muted); font-size:12px; line-height:1.55; }
+.tips a { font-size:12px; font-weight:800; }
+footer { padding:15px 0 0; border-top:1px solid #26364b; color:#8192aa; font-size:11px; }
+@media(max-width:700px) {
+ .shell { width:min(100% - 22px,1120px); padding-top:14px; }
+ .hero { padding:38px 0 18px; }
+ .intro { font-size:14px; }
+ .actions { display:grid; grid-template-columns:1fr 1fr; }
+ .play-button,.secondary-button { justify-content:center; padding:0 10px; min-height:56px; font-size:13px; }
+ .game-frame { height:58vh; min-height:320px; }
+ .tips { grid-template-columns:1fr; gap:9px; }
+ .tips article { padding:14px; }
+}
+@media(orientation:portrait) and (max-width:700px) {
+ .game-frame { height:54vh; }
+}
